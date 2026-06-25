@@ -1,4 +1,4 @@
-.App {
+/* .App {
   text-align: center;
 }
 
@@ -35,4 +35,16 @@
   to {
     transform: rotate(360deg);
   }
+} */
+
+
+.grid{
+  display: grid;
+  grid-template-colums: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card{
+  border: 1px solid black;
+  padding: 10px;
 }
