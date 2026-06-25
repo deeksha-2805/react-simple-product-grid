@@ -1,4 +1,5 @@
 import './App.css';
+import ProductGrid from './ProductGrid';
 
 function App() {
 
@@ -37,15 +38,18 @@ function App() {
     //     </a>
     //   </header>
     // </div>
-    <div className="grid">
-      {products.map((product) => (
-        <div classname="card" key={product.id}>
-          <h3>{product.name}</h3>
-          <p>Price: ${product.price}</p>
-        </div>
-      ))}
-
-    </div>
+    // <div className="grid">
+    //   {products.map((product) => (
+    //     <div classname="card" key={product.id}>
+    //       <h3>{product.name}</h3>
+    //       <p>Price: ${product.price}</p>
+    //     </div>
+    //   ))}
+    // </div>
+  <div>
+     <h3>Products</h3>
+     <ProductGrid products={products}/>
+     </div>
   );
 }
 
